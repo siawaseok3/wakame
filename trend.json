@@ -1,44 +1,49 @@
 {
-  "updated": "2026-12-02T06:38:34.844Z",
+  "updated": "2026-12-02T07:38:36.886Z",
   "trending": [
     {
-      "id": "AE8HrVUTqaU",
-      "title": "NiziU(니쥬) \"Jolly Jolly\" M/V",
-      "channel": "JYP Entertainment",
-      "channelId": "UCaO6TYtlC8U5ttz62hTrZgg",
-      "publishedAt": "2026-12-01T15:00:12Z",
+      "id": "dKfRwHimEmo",
+      "title": "ONE N' ONLY／ “Samba de Night Fever” Music Video",
+      "channel": "ONE N' ONLY TV",
+      "channelId": "UC8Qwnts13zIh2EYUCau6m3w",
+      "publishedAt": "2026-12-02T03:00:07Z",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/AE8HrVUTqaU/default.jpg",
+          "url": "https://i.ytimg.com/vi/dKfRwHimEmo/default.jpg",
           "width": 120,
           "height": 90
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/AE8HrVUTqaU/mqdefault.jpg",
+          "url": "https://i.ytimg.com/vi/dKfRwHimEmo/mqdefault.jpg",
           "width": 320,
           "height": 180
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/AE8HrVUTqaU/hqdefault.jpg",
+          "url": "https://i.ytimg.com/vi/dKfRwHimEmo/hqdefault.jpg",
           "width": 480,
           "height": 360
         },
         "standard": {
-          "url": "https://i.ytimg.com/vi/AE8HrVUTqaU/sddefault.jpg",
+          "url": "https://i.ytimg.com/vi/dKfRwHimEmo/sddefault.jpg",
           "width": 640,
           "height": 480
         },
         "maxres": {
-          "url": "https://i.ytimg.com/vi/AE8HrVUTqaU/maxresdefault.jpg",
+          "url": "https://i.ytimg.com/vi/dKfRwHimEmo/maxresdefault.jpg",
           "width": 1280,
           "height": 720
+        },
+        "fhd": {
+          "url": "https://i.ytimg.com/vi/dKfRwHimEmo/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
         }
       },
-      "duration": "PT3M53S",
-      "viewCount": "1689597",
-      "likeCount": "23760",
-      "commentCount": "2691",
-      "channelIcon": "https://yt3.ggpht.com/2gb_g-qmLOeU6ZC3xyEPFN-fxDqkOkqr44TapTNi6iKQfLL13nOK6kuPWtYVTMPuiyT2tcb64A=s800-c-k-c0x00ffffff-no-rj"
+      "duration": "PT3M28S",
+      "viewCount": "102225",
+      "likeCount": "18103",
+      "commentCount": "1766",
+      "channelIcon": "https://yt3.ggpht.com/cINWILPGm5-rSXScMi_ZoOaHByUbwwpp36gYALT7qdJikWgdz2YXg49ZpGXmgDmxynm8qtiPtlo=s800-c-k-c0x00ffffff-no-rj"
     },
     {
       "id": "vqekgP1_BAk",
@@ -79,9 +84,9 @@
         }
       },
       "duration": "PT1M43S",
-      "viewCount": "60175",
-      "likeCount": "865",
-      "commentCount": "42",
+      "viewCount": "80852",
+      "likeCount": "929",
+      "commentCount": "46",
       "channelIcon": "https://yt3.ggpht.com/ytc/AIdro_lSjKEjKeJkCAPI5wSXbZjd9yvwYjDoSfPeRcjvG_-f4A0=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -123,54 +128,49 @@
         }
       },
       "duration": "PT4H8M7S",
-      "viewCount": "1092446",
-      "likeCount": "5873",
-      "commentCount": "302",
+      "viewCount": "1094746",
+      "likeCount": "5882",
+      "commentCount": "308",
       "channelIcon": "https://yt3.ggpht.com/_WAUFNDbss43tzgCofCVjZGbWIr1mbbFqDRGNPiEdUJwNS37b1ABvGDcmzyIwffNIVo3Q0B_5yk=s800-c-k-c0x00ffffff-no-rj"
     },
     {
-      "id": "dKfRwHimEmo",
-      "title": "ONE N' ONLY／ “Samba de Night Fever” Music Video",
-      "channel": "ONE N' ONLY TV",
-      "channelId": "UC8Qwnts13zIh2EYUCau6m3w",
-      "publishedAt": "2026-12-02T03:00:07Z",
+      "id": "AE8HrVUTqaU",
+      "title": "NiziU(니쥬) \"Jolly Jolly\" M/V",
+      "channel": "JYP Entertainment",
+      "channelId": "UCaO6TYtlC8U5ttz62hTrZgg",
+      "publishedAt": "2026-12-01T15:00:12Z",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/dKfRwHimEmo/default.jpg",
+          "url": "https://i.ytimg.com/vi/AE8HrVUTqaU/default.jpg",
           "width": 120,
           "height": 90
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/dKfRwHimEmo/mqdefault.jpg",
+          "url": "https://i.ytimg.com/vi/AE8HrVUTqaU/mqdefault.jpg",
           "width": 320,
           "height": 180
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/dKfRwHimEmo/hqdefault.jpg",
+          "url": "https://i.ytimg.com/vi/AE8HrVUTqaU/hqdefault.jpg",
           "width": 480,
           "height": 360
         },
         "standard": {
-          "url": "https://i.ytimg.com/vi/dKfRwHimEmo/sddefault.jpg",
+          "url": "https://i.ytimg.com/vi/AE8HrVUTqaU/sddefault.jpg",
           "width": 640,
           "height": 480
         },
         "maxres": {
-          "url": "https://i.ytimg.com/vi/dKfRwHimEmo/maxresdefault.jpg",
+          "url": "https://i.ytimg.com/vi/AE8HrVUTqaU/maxresdefault.jpg",
           "width": 1280,
           "height": 720
-        },
-        "fhd": {
-          "url": "https://i.ytimg.com/vi/dKfRwHimEmo/fhddefault.jpg",
-          "width": 1920,
-          "height": 1080
         }
       },
-      "duration": "PT3M28S",
-      "viewCount": "82386",
-      "likeCount": "15812",
-      "commentCount": "1630",
-      "channelIcon": "https://yt3.ggpht.com/cINWILPGm5-rSXScMi_ZoOaHByUbwwpp36gYALT7qdJikWgdz2YXg49ZpGXmgDmxynm8qtiPtlo=s800-c-k-c0x00ffffff-no-rj"
+      "duration": "PT3M53S",
+      "viewCount": "1731876",
+      "likeCount": "24302",
+      "commentCount": "2745",
+      "channelIcon": "https://yt3.ggpht.com/2gb_g-qmLOeU6ZC3xyEPFN-fxDqkOkqr44TapTNi6iKQfLL13nOK6kuPWtYVTMPuiyT2tcb64A=s800-c-k-c0x00ffffff-no-rj"
     },
     {
       "id": "qNTOmX2WJDY",
@@ -206,8 +206,8 @@
         }
       },
       "duration": "PT1M24S",
-      "viewCount": "160120",
-      "likeCount": "751",
+      "viewCount": "163058",
+      "likeCount": "762",
       "commentCount": "142",
       "channelIcon": "https://yt3.ggpht.com/VvPFaxHYEZxWbNaqFfWcd0whAzwNZvEwnw5WYlGzsXyqdj7mxdeO5-RqDlRnlh9F8JYXkHdbXw=s800-c-k-c0x00ffffff-no-rj"
     },
@@ -250,8 +250,8 @@
         }
       },
       "duration": "PT2M43S",
-      "viewCount": "938271",
-      "likeCount": "22169",
+      "viewCount": "960661",
+      "likeCount": "22832",
       "channelIcon": "https://yt3.ggpht.com/ytc/AIdro_kWAjWA0CQHgV5tRo-8aZ-Uk8OI22tGLRFaFvulL5QiPik=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -293,9 +293,9 @@
         }
       },
       "duration": "PT8M50S",
-      "viewCount": "410200",
-      "likeCount": "22465",
-      "commentCount": "1277",
+      "viewCount": "418662",
+      "likeCount": "22796",
+      "commentCount": "1286",
       "channelIcon": "https://yt3.ggpht.com/ixsKC8Mksd0R6lfouSrbFN1rAR4364efb9mmdBrsVvWv5Vj7n9fadA9HsCAUa4xSY5aLtfes=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -337,9 +337,9 @@
         }
       },
       "duration": "PT1M35S",
-      "viewCount": "18518573",
-      "likeCount": "284408",
-      "commentCount": "23107",
+      "viewCount": "18575539",
+      "likeCount": "285216",
+      "commentCount": "23141",
       "channelIcon": "https://yt3.ggpht.com/6h_TKBeaT6QOIqIkjFO96tEpEcbqmW9SiUtit0L0_J-fM5uwwqYGuEa78-Zpol3jnZFugoY=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -381,9 +381,9 @@
         }
       },
       "duration": "PT48M",
-      "viewCount": "394219",
-      "likeCount": "10092",
-      "commentCount": "313",
+      "viewCount": "403000",
+      "likeCount": "10260",
+      "commentCount": "319",
       "channelIcon": "https://yt3.ggpht.com/8As_9BNStMWZgMqYkBwTwKWNAIpH8Hj4zMdA5ewQzbmtI9KzlzF6AHY0HKUE7xfeo8VvCeqNqc4=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -425,9 +425,9 @@
         }
       },
       "duration": "PT4M15S",
-      "viewCount": "382246",
-      "likeCount": "22201",
-      "commentCount": "761",
+      "viewCount": "391865",
+      "likeCount": "22460",
+      "commentCount": "768",
       "channelIcon": "https://yt3.ggpht.com/ytc/AIdro_nt-X-XmWcQxxCuapyOo9t67TWvGchiH_BxPod0SNnIZxU=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -469,9 +469,9 @@
         }
       },
       "duration": "PT34M40S",
-      "viewCount": "391603",
-      "likeCount": "8803",
-      "commentCount": "289",
+      "viewCount": "398367",
+      "likeCount": "8901",
+      "commentCount": "296",
       "channelIcon": "https://yt3.ggpht.com/67GDNUSehWk07qLTsSg9EVCDqD1DieU8JrNBSf0X2j1g0S-Dummyd14WTkC4ex3tcmdd7J_A=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -508,9 +508,9 @@
         }
       },
       "duration": "PT5M51S",
-      "viewCount": "402356",
-      "likeCount": "14087",
-      "commentCount": "718",
+      "viewCount": "410869",
+      "likeCount": "14218",
+      "commentCount": "726",
       "channelIcon": "https://yt3.ggpht.com/b0RQfyQaYZma1L-uNgcFBGuzLDRLhwACV27QeQtkALMskR4j411pl36Gheso5y11_036xiYl=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -547,9 +547,9 @@
         }
       },
       "duration": "PT2H6M20S",
-      "viewCount": "430161",
-      "likeCount": "3499",
-      "commentCount": "472",
+      "viewCount": "434794",
+      "likeCount": "3520",
+      "commentCount": "474",
       "channelIcon": "https://yt3.ggpht.com/ytc/AIdro_kF1Yh78vuCMjNSEhHMhANKA_Ku6Bwt6vNlyD3uv9ITds8=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -591,9 +591,9 @@
         }
       },
       "duration": "PT4M33S",
-      "viewCount": "297741",
-      "likeCount": "12670",
-      "commentCount": "1333",
+      "viewCount": "304166",
+      "likeCount": "12805",
+      "commentCount": "1348",
       "channelIcon": "https://yt3.ggpht.com/ytc/AIdro_k0F3f9ohbblV6xtcd9m4MOzGFj7XzelTEwGhLOdYmvHA=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -630,8 +630,8 @@
         }
       },
       "duration": "PT6H52M2S",
-      "viewCount": "570536",
-      "likeCount": "2206",
+      "viewCount": "571463",
+      "likeCount": "2209",
       "commentCount": "29",
       "channelIcon": "https://yt3.ggpht.com/ESuvYyTFMJVhpRhAUFDDDu1weQH-7qErKzgmzb8wln_m60ANwA9Asy-WbauBBS89k7j3fBI_6w=s800-c-k-c0x00ffffff-no-rj"
     },
@@ -674,9 +674,9 @@
         }
       },
       "duration": "PT9M34S",
-      "viewCount": "189371",
-      "likeCount": "3878",
-      "commentCount": "541",
+      "viewCount": "193882",
+      "likeCount": "3978",
+      "commentCount": "552",
       "channelIcon": "https://yt3.ggpht.com/AmQXOW30mDWyCfdlBuLX752hbd_Y167yBz45gw42HCQgjF_x9jDOAQj9gqvRdHttswm5ma-Q3A=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -718,9 +718,9 @@
         }
       },
       "duration": "PT1H3M3S",
-      "viewCount": "275471",
-      "likeCount": "1852",
-      "commentCount": "406",
+      "viewCount": "282447",
+      "likeCount": "1884",
+      "commentCount": "412",
       "channelIcon": "https://yt3.ggpht.com/f0I0OvShJ23AJTxzfDyBibQ8hxRwDVVz7FF8Qx3BhNkRvE7GEAPxzDIcfaB3mpc7GyM7KI8ITaA=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -762,9 +762,9 @@
         }
       },
       "duration": "PT3M45S",
-      "viewCount": "172917",
-      "likeCount": "12799",
-      "commentCount": "1633",
+      "viewCount": "176731",
+      "likeCount": "12926",
+      "commentCount": "1650",
       "channelIcon": "https://yt3.ggpht.com/ytc/AIdro_k6gZarhPKNgIIKtD5imS3RSfLFe7nryyOr3LaB90G5_MU=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -801,9 +801,9 @@
         }
       },
       "duration": "PT1H32M38S",
-      "viewCount": "211029",
-      "likeCount": "2405",
-      "commentCount": "535",
+      "viewCount": "213758",
+      "likeCount": "2425",
+      "commentCount": "538",
       "channelIcon": "https://yt3.ggpht.com/aJogPGWAkvy6z0IrBvEvPeq60gJOA7ebFP_1ohSsYuV_hW1GsuLULVbDzAFzvA-cTrpWJucf=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -845,9 +845,9 @@
         }
       },
       "duration": "PT4M13S",
-      "viewCount": "247605",
-      "likeCount": "7504",
-      "commentCount": "468",
+      "viewCount": "256431",
+      "likeCount": "7687",
+      "commentCount": "472",
       "channelIcon": "https://yt3.ggpht.com/CI2JL6tLJI-mWcC6MQDgSQbFtu7vLlVOkVNBvNKEofuCNiw1o6r3M2xstj3BA5ZOgfAWojZBFA=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -889,9 +889,9 @@
         }
       },
       "duration": "PT12M11S",
-      "viewCount": "371401",
-      "likeCount": "5316",
-      "commentCount": "505",
+      "viewCount": "380976",
+      "likeCount": "5518",
+      "commentCount": "515",
       "channelIcon": "https://yt3.ggpht.com/G52c83kXddX1BGHSY43NGdiqnrLav9wyIqJVxbLWA-6cdOw__rFhdeqUzwxd7OTDOD5ApUAPGw=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -933,9 +933,9 @@
         }
       },
       "duration": "PT3M6S",
-      "viewCount": "749135",
-      "likeCount": "24639",
-      "commentCount": "1323",
+      "viewCount": "754762",
+      "likeCount": "24768",
+      "commentCount": "1328",
       "channelIcon": "https://yt3.ggpht.com/QC70RMzM4sJGhLWmls9d44CyoSh--QuX9M9XJLHihvl--l9zB2ZBs_JqWJrk-Ooa5oIZzISH=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -972,9 +972,9 @@
         }
       },
       "duration": "PT3H15M25S",
-      "viewCount": "614734",
-      "likeCount": "9806",
-      "commentCount": "141",
+      "viewCount": "616565",
+      "likeCount": "9824",
+      "commentCount": "142",
       "channelIcon": "https://yt3.ggpht.com/ytc/AIdro_k5mjdt1wcbaYCXKwmDpVXmSGtOc-LH3WjIyUHVC4soP28=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -1016,9 +1016,9 @@
         }
       },
       "duration": "PT3M44S",
-      "viewCount": "122771",
-      "likeCount": "8705",
-      "commentCount": "745",
+      "viewCount": "125898",
+      "likeCount": "8866",
+      "commentCount": "754",
       "channelIcon": "https://yt3.ggpht.com/qWvKb5W4xGVs4DQsAljG_MimFwoaclXvAgQivyBgJFKKXgxmIJRCo7XCSbaKsiCLwJ3FiwTc=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -1060,9 +1060,9 @@
         }
       },
       "duration": "PT27M36S",
-      "viewCount": "315520",
-      "likeCount": "2206",
-      "commentCount": "637",
+      "viewCount": "320483",
+      "likeCount": "2229",
+      "commentCount": "642",
       "channelIcon": "https://yt3.ggpht.com/ytc/AIdro_mjkKpS4x-UPkFNSBHpSG6QNGQFJudaoILMvswx4p1mTm0=s800-c-k-c0x00ffffff-no-rj"
     }
   ],
@@ -1106,9 +1106,9 @@
         }
       },
       "duration": "PT4M13S",
-      "viewCount": "6521019",
-      "likeCount": "82381",
-      "commentCount": "8679",
+      "viewCount": "6643401",
+      "likeCount": "82483",
+      "commentCount": "8700",
       "channelIcon": "https://yt3.ggpht.com/kQ683icEJighOIcEJ9Hh54rSurBA3MYIV6FVUzAdLjlWwnvS97sMDfeDzUX3CrCbEf_cW65GmFg=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -1150,9 +1150,9 @@
         }
       },
       "duration": "PT3M26S",
-      "viewCount": "4220546",
-      "likeCount": "56518",
-      "commentCount": "10478",
+      "viewCount": "4233867",
+      "likeCount": "56553",
+      "commentCount": "10485",
       "channelIcon": "https://yt3.ggpht.com/Uacl2y-SlWxgNVpQnvXfU8gKY-YyqePtXNbLetmq8CsJ0cWasmQOCozRJSExjkEPYw2YV2VaCQ=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -1194,9 +1194,9 @@
         }
       },
       "duration": "PT4M21S",
-      "viewCount": "840452",
-      "likeCount": "16819",
-      "commentCount": "15990",
+      "viewCount": "844315",
+      "likeCount": "16831",
+      "commentCount": "16060",
       "channelIcon": "https://yt3.ggpht.com/ocESIeOQTW5qT8TjP4dLPNGj-D7R2aqCPg3QlI59NBB4GKqUTfhMWV_Dxlh1E7ZsZsr9RpuWtQ=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -1233,9 +1233,9 @@
         }
       },
       "duration": "PT3M52S",
-      "viewCount": "758632",
-      "likeCount": "38570",
-      "commentCount": "3251",
+      "viewCount": "763763",
+      "likeCount": "38625",
+      "commentCount": "3255",
       "channelIcon": "https://yt3.ggpht.com/r39wW3NpUcuegrr4Dx5W3Cc47vdfqHv6AQJplBYZ1cV4Wzd6nrJh5JjuqFjAd29xVcK3EOP8AQ=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -1277,9 +1277,9 @@
         }
       },
       "duration": "PT4M4S",
-      "viewCount": "4965680",
-      "likeCount": "78434",
-      "commentCount": "3261",
+      "viewCount": "4984523",
+      "likeCount": "78571",
+      "commentCount": "3268",
       "channelIcon": "https://yt3.ggpht.com/9BgyvTvh7ChcvzmTaVswHeMhsYkdioM9NUWYF7nuTXgRR_UTWBJxh3_VYz-LETn-Xcxg_BykZjs=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -1321,9 +1321,9 @@
         }
       },
       "duration": "PT4M31S",
-      "viewCount": "1452416",
-      "likeCount": "19582",
-      "commentCount": "2495",
+      "viewCount": "1455521",
+      "likeCount": "19597",
+      "commentCount": "2499",
       "channelIcon": "https://yt3.ggpht.com/ytc/AIdro_lqXCVcVu_YtberubXIroneyhbTy9c-fdv10yrFMWIV7g=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -1360,9 +1360,9 @@
         }
       },
       "duration": "PT5M51S",
-      "viewCount": "402356",
-      "likeCount": "14087",
-      "commentCount": "718",
+      "viewCount": "410869",
+      "likeCount": "14218",
+      "commentCount": "726",
       "channelIcon": "https://yt3.ggpht.com/b0RQfyQaYZma1L-uNgcFBGuzLDRLhwACV27QeQtkALMskR4j411pl36Gheso5y11_036xiYl=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -1404,9 +1404,9 @@
         }
       },
       "duration": "PT4M27S",
-      "viewCount": "9269325",
-      "likeCount": "67234",
-      "commentCount": "4516",
+      "viewCount": "9296884",
+      "likeCount": "67268",
+      "commentCount": "4515",
       "channelIcon": "https://yt3.ggpht.com/ixsKC8Mksd0R6lfouSrbFN1rAR4364efb9mmdBrsVvWv5Vj7n9fadA9HsCAUa4xSY5aLtfes=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -1448,9 +1448,9 @@
         }
       },
       "duration": "PT3M50S",
-      "viewCount": "2547476",
-      "likeCount": "74690",
-      "commentCount": "24968",
+      "viewCount": "2553015",
+      "likeCount": "74721",
+      "commentCount": "24978",
       "channelIcon": "https://yt3.ggpht.com/fR8rppBH-Bh5WbTHHDqy9hA8bGNELcovksmD7exMb1qK50xSghoSnMk9Pf-j03thAsMOYGJe6w=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -1492,9 +1492,9 @@
         }
       },
       "duration": "PT3M6S",
-      "viewCount": "749135",
-      "likeCount": "24639",
-      "commentCount": "1323",
+      "viewCount": "754762",
+      "likeCount": "24768",
+      "commentCount": "1328",
       "channelIcon": "https://yt3.ggpht.com/QC70RMzM4sJGhLWmls9d44CyoSh--QuX9M9XJLHihvl--l9zB2ZBs_JqWJrk-Ooa5oIZzISH=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -1536,9 +1536,9 @@
         }
       },
       "duration": "PT3M9S",
-      "viewCount": "718446",
-      "likeCount": "31702",
-      "commentCount": "2883",
+      "viewCount": "719919",
+      "likeCount": "31711",
+      "commentCount": "2884",
       "channelIcon": "https://yt3.ggpht.com/DrSoheY2DZ-jDnHuKsFT9PcQaZ_Nue71zD1bDrSZ6bgpKJ8QhhpV2FbIdJlKGNQugKW9LLfSyg=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -1580,9 +1580,9 @@
         }
       },
       "duration": "PT3M14S",
-      "viewCount": "2079305",
-      "likeCount": "41438",
-      "commentCount": "1784",
+      "viewCount": "2089730",
+      "likeCount": "41610",
+      "commentCount": "1791",
       "channelIcon": "https://yt3.ggpht.com/y6q758b0MjT6HIK2YIqUY0Vn3YanapJBTYIYEYHZmSqehYW_dpPGvrM2FhHCqiIqciQznTq7KJI=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -1619,9 +1619,9 @@
         }
       },
       "duration": "PT3M22S",
-      "viewCount": "2280321",
-      "likeCount": "24482",
-      "commentCount": "976",
+      "viewCount": "2285530",
+      "likeCount": "24510",
+      "commentCount": "980",
       "channelIcon": "https://yt3.ggpht.com/UkR8ha01nOPJ6Lcm1JXv2MyUnk3rT_B8JlHlIlpe1RUvn_a58vMV1UjpqU0qMvmgLa2JKZTd=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -1663,9 +1663,9 @@
         }
       },
       "duration": "PT3M57S",
-      "viewCount": "511961",
-      "likeCount": "23953",
-      "commentCount": "1233",
+      "viewCount": "514082",
+      "likeCount": "23984",
+      "commentCount": "1235",
       "channelIcon": "https://yt3.ggpht.com/Ers8oNqRgcCCbwR4UVF4xYnfdxwvf-0BwtCfwcQjjQiZCsMrMCW2ZjCskxQrE6AX3UX0GHz2Sw=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -1707,9 +1707,9 @@
         }
       },
       "duration": "PT2M54S",
-      "viewCount": "7092727",
-      "likeCount": "475357",
-      "commentCount": "18953",
+      "viewCount": "7102668",
+      "likeCount": "475537",
+      "commentCount": "18955",
       "channelIcon": "https://yt3.ggpht.com/cW6J9yzMSsHTau2XV4txgd8IDcYyJCoHl8Wo1Q27P7Mm1FhO4o29QQ_ZIZOKFXfaZpo_MNPxYqQ=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -1751,9 +1751,9 @@
         }
       },
       "duration": "PT2M44S",
-      "viewCount": "6903379",
-      "likeCount": "237188",
-      "commentCount": "11850",
+      "viewCount": "6926943",
+      "likeCount": "237443",
+      "commentCount": "11855",
       "channelIcon": "https://yt3.ggpht.com/ytc/AIdro_n0J82ENLVh_wfaD7eOSjwfqloqGswqBxH4H-gg8PscRKw=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -1795,9 +1795,9 @@
         }
       },
       "duration": "PT3M59S",
-      "viewCount": "472464",
-      "likeCount": "26041",
-      "commentCount": "1101",
+      "viewCount": "478439",
+      "likeCount": "26135",
+      "commentCount": "1103",
       "channelIcon": "https://yt3.ggpht.com/uCAQhNbKYSZFgPtETjulyItmsF7qljfekAN1I28wfKWiarxKzFuBhk1sTT_Avo7rX2kPUn3Iuw=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -1834,54 +1834,10 @@
         }
       },
       "duration": "PT3M48S",
-      "viewCount": "2027769",
-      "likeCount": "25365",
-      "commentCount": "700",
+      "viewCount": "2031221",
+      "likeCount": "25390",
+      "commentCount": "701",
       "channelIcon": "https://yt3.ggpht.com/J2DgpNVP979oGrzl3R4LKIp2MtEh970DaOszCSQzZGwsi6BoUIafYus2_Z5neXvNJfrSTvmolyM=s800-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "id": "Y_I_NOHVwzI",
-      "title": "初星学園 「メタモルフォーゼ」Official Music Video (HATSUBOSHI GAKUEN - Metamorphose)",
-      "channel": "初星学園",
-      "channelId": "UC2dXx-3RXeeP8hA5AGt8vuw",
-      "publishedAt": "2026-11-16T13:00:11Z",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/Y_I_NOHVwzI/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/Y_I_NOHVwzI/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/Y_I_NOHVwzI/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/Y_I_NOHVwzI/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/Y_I_NOHVwzI/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        },
-        "fhd": {
-          "url": "https://i.ytimg.com/vi/Y_I_NOHVwzI/fhddefault.jpg",
-          "width": 1920,
-          "height": 1080
-        }
-      },
-      "duration": "PT3M25S",
-      "viewCount": "6403280",
-      "likeCount": "100780",
-      "commentCount": "4306",
-      "channelIcon": "https://yt3.ggpht.com/HCnuNnUDi2lo3UZ-nqhmjVCp3Az4KsnvCTB7OQkwmMdQR0Da-x1oHdVLRizN6_McI4RiGivPNQ=s800-c-k-c0x00ffffff-no-rj"
     },
     {
       "id": "qVYHgwDUz4w",
@@ -1922,10 +1878,54 @@
         }
       },
       "duration": "PT4M37S",
-      "viewCount": "883209",
-      "likeCount": "31797",
+      "viewCount": "885027",
+      "likeCount": "31821",
       "commentCount": "460",
       "channelIcon": "https://yt3.ggpht.com/aMXcrlHw-v17QYLPwCpz7dlFYWEQTOrHEgF3yn8LRYYtiJdY7uaXcEFWlQ3MfDeMlMCD6Tkh8G0=s800-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "Y_I_NOHVwzI",
+      "title": "初星学園 「メタモルフォーゼ」Official Music Video (HATSUBOSHI GAKUEN - Metamorphose)",
+      "channel": "初星学園",
+      "channelId": "UC2dXx-3RXeeP8hA5AGt8vuw",
+      "publishedAt": "2026-11-16T13:00:11Z",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/Y_I_NOHVwzI/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/Y_I_NOHVwzI/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/Y_I_NOHVwzI/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/Y_I_NOHVwzI/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/Y_I_NOHVwzI/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        "fhd": {
+          "url": "https://i.ytimg.com/vi/Y_I_NOHVwzI/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      },
+      "duration": "PT3M25S",
+      "viewCount": "6411078",
+      "likeCount": "100847",
+      "commentCount": "4310",
+      "channelIcon": "https://yt3.ggpht.com/HCnuNnUDi2lo3UZ-nqhmjVCp3Az4KsnvCTB7OQkwmMdQR0Da-x1oHdVLRizN6_McI4RiGivPNQ=s800-c-k-c0x00ffffff-no-rj"
     },
     {
       "id": "c-U85Aa-F_c",
@@ -1961,9 +1961,9 @@
         }
       },
       "duration": "PT4M39S",
-      "viewCount": "422781",
-      "likeCount": "14378",
-      "commentCount": "1546",
+      "viewCount": "424394",
+      "likeCount": "14399",
+      "commentCount": "1549",
       "channelIcon": "https://yt3.ggpht.com/ytc/AIdro_k0F3f9ohbblV6xtcd9m4MOzGFj7XzelTEwGhLOdYmvHA=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -2005,8 +2005,8 @@
         }
       },
       "duration": "PT3M11S",
-      "viewCount": "616549",
-      "likeCount": "17116",
+      "viewCount": "618436",
+      "likeCount": "17145",
       "commentCount": "545",
       "channelIcon": "https://yt3.ggpht.com/HCnuNnUDi2lo3UZ-nqhmjVCp3Az4KsnvCTB7OQkwmMdQR0Da-x1oHdVLRizN6_McI4RiGivPNQ=s800-c-k-c0x00ffffff-no-rj"
     },
@@ -2049,8 +2049,8 @@
         }
       },
       "duration": "PT4M43S",
-      "viewCount": "959985",
-      "likeCount": "9729",
+      "viewCount": "966259",
+      "likeCount": "9743",
       "commentCount": "389",
       "channelIcon": "https://yt3.ggpht.com/wR7_zUBVjoxZ97eJeY_yE3rrpNhZgtUUE3Q9gSgLwQaQF4UTk9FLtI1YEPVcjGfOb-CLs2P1=s800-c-k-c0x00ffffff-no-rj"
     },
@@ -2088,9 +2088,9 @@
         }
       },
       "duration": "PT3M53S",
-      "viewCount": "1689597",
-      "likeCount": "23760",
-      "commentCount": "2691",
+      "viewCount": "1731876",
+      "likeCount": "24302",
+      "commentCount": "2745",
       "channelIcon": "https://yt3.ggpht.com/2gb_g-qmLOeU6ZC3xyEPFN-fxDqkOkqr44TapTNi6iKQfLL13nOK6kuPWtYVTMPuiyT2tcb64A=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -2132,9 +2132,9 @@
         }
       },
       "duration": "PT5M7S",
-      "viewCount": "482464",
-      "likeCount": "14870",
-      "commentCount": "943",
+      "viewCount": "484605",
+      "likeCount": "14901",
+      "commentCount": "945",
       "channelIcon": "https://yt3.ggpht.com/fFsutP_yvpOG-geT0ESFj28oS58qXgeWK1CXU2q0ZySa4RqF4E9fXaByNsomXph89CAqsgr2wdU=s800-c-k-c0x00ffffff-no-rj"
     }
   ],
@@ -2178,9 +2178,9 @@
         }
       },
       "duration": "PT4H8M7S",
-      "viewCount": "1092446",
-      "likeCount": "5873",
-      "commentCount": "302",
+      "viewCount": "1094746",
+      "likeCount": "5882",
+      "commentCount": "308",
       "channelIcon": "https://yt3.ggpht.com/_WAUFNDbss43tzgCofCVjZGbWIr1mbbFqDRGNPiEdUJwNS37b1ABvGDcmzyIwffNIVo3Q0B_5yk=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -2222,8 +2222,8 @@
         }
       },
       "duration": "PT2M43S",
-      "viewCount": "938271",
-      "likeCount": "22169",
+      "viewCount": "960661",
+      "likeCount": "22832",
       "channelIcon": "https://yt3.ggpht.com/ytc/AIdro_kWAjWA0CQHgV5tRo-8aZ-Uk8OI22tGLRFaFvulL5QiPik=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -2265,9 +2265,9 @@
         }
       },
       "duration": "PT48M",
-      "viewCount": "394219",
-      "likeCount": "10092",
-      "commentCount": "313",
+      "viewCount": "403000",
+      "likeCount": "10260",
+      "commentCount": "319",
       "channelIcon": "https://yt3.ggpht.com/8As_9BNStMWZgMqYkBwTwKWNAIpH8Hj4zMdA5ewQzbmtI9KzlzF6AHY0HKUE7xfeo8VvCeqNqc4=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -2309,9 +2309,9 @@
         }
       },
       "duration": "PT34M40S",
-      "viewCount": "391603",
-      "likeCount": "8803",
-      "commentCount": "289",
+      "viewCount": "398367",
+      "likeCount": "8901",
+      "commentCount": "296",
       "channelIcon": "https://yt3.ggpht.com/67GDNUSehWk07qLTsSg9EVCDqD1DieU8JrNBSf0X2j1g0S-Dummyd14WTkC4ex3tcmdd7J_A=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -2348,9 +2348,9 @@
         }
       },
       "duration": "PT2H6M20S",
-      "viewCount": "430161",
-      "likeCount": "3499",
-      "commentCount": "472",
+      "viewCount": "434794",
+      "likeCount": "3520",
+      "commentCount": "474",
       "channelIcon": "https://yt3.ggpht.com/ytc/AIdro_kF1Yh78vuCMjNSEhHMhANKA_Ku6Bwt6vNlyD3uv9ITds8=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -2387,8 +2387,8 @@
         }
       },
       "duration": "PT6H52M2S",
-      "viewCount": "570536",
-      "likeCount": "2206",
+      "viewCount": "571463",
+      "likeCount": "2209",
       "commentCount": "29",
       "channelIcon": "https://yt3.ggpht.com/ESuvYyTFMJVhpRhAUFDDDu1weQH-7qErKzgmzb8wln_m60ANwA9Asy-WbauBBS89k7j3fBI_6w=s800-c-k-c0x00ffffff-no-rj"
     },
@@ -2431,9 +2431,9 @@
         }
       },
       "duration": "PT1H3M3S",
-      "viewCount": "275471",
-      "likeCount": "1852",
-      "commentCount": "406",
+      "viewCount": "282447",
+      "likeCount": "1884",
+      "commentCount": "412",
       "channelIcon": "https://yt3.ggpht.com/f0I0OvShJ23AJTxzfDyBibQ8hxRwDVVz7FF8Qx3BhNkRvE7GEAPxzDIcfaB3mpc7GyM7KI8ITaA=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -2470,9 +2470,9 @@
         }
       },
       "duration": "PT1H32M38S",
-      "viewCount": "211029",
-      "likeCount": "2405",
-      "commentCount": "535",
+      "viewCount": "213758",
+      "likeCount": "2425",
+      "commentCount": "538",
       "channelIcon": "https://yt3.ggpht.com/aJogPGWAkvy6z0IrBvEvPeq60gJOA7ebFP_1ohSsYuV_hW1GsuLULVbDzAFzvA-cTrpWJucf=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -2514,9 +2514,9 @@
         }
       },
       "duration": "PT12M11S",
-      "viewCount": "371401",
-      "likeCount": "5316",
-      "commentCount": "505",
+      "viewCount": "380976",
+      "likeCount": "5518",
+      "commentCount": "515",
       "channelIcon": "https://yt3.ggpht.com/G52c83kXddX1BGHSY43NGdiqnrLav9wyIqJVxbLWA-6cdOw__rFhdeqUzwxd7OTDOD5ApUAPGw=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -2553,9 +2553,9 @@
         }
       },
       "duration": "PT3H15M25S",
-      "viewCount": "614734",
-      "likeCount": "9806",
-      "commentCount": "141",
+      "viewCount": "616565",
+      "likeCount": "9824",
+      "commentCount": "142",
       "channelIcon": "https://yt3.ggpht.com/ytc/AIdro_k5mjdt1wcbaYCXKwmDpVXmSGtOc-LH3WjIyUHVC4soP28=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -2597,9 +2597,9 @@
         }
       },
       "duration": "PT27M36S",
-      "viewCount": "315520",
-      "likeCount": "2206",
-      "commentCount": "637",
+      "viewCount": "320483",
+      "likeCount": "2229",
+      "commentCount": "642",
       "channelIcon": "https://yt3.ggpht.com/ytc/AIdro_mjkKpS4x-UPkFNSBHpSG6QNGQFJudaoILMvswx4p1mTm0=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -2641,8 +2641,8 @@
         }
       },
       "duration": "PT27M9S",
-      "viewCount": "260546",
-      "likeCount": "1621",
+      "viewCount": "268272",
+      "likeCount": "1650",
       "commentCount": "101",
       "channelIcon": "https://yt3.ggpht.com/ytc/AIdro_ngLvCcDRTHwBYprIDOB_IYjIhS7eTrILar_AJxaT62-K0=s800-c-k-c0x00ffffff-no-rj"
     },
@@ -2680,9 +2680,9 @@
         }
       },
       "duration": "PT58M22S",
-      "viewCount": "166896",
-      "likeCount": "1149",
-      "commentCount": "376",
+      "viewCount": "171125",
+      "likeCount": "1167",
+      "commentCount": "379",
       "channelIcon": "https://yt3.ggpht.com/ytc/AIdro_nEK176i3cmeOg8fZgG7jQobKIHB4MHkf7o0p4VEyljuW0=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -2724,8 +2724,8 @@
         }
       },
       "duration": "PT18M47S",
-      "viewCount": "183287",
-      "likeCount": "878",
+      "viewCount": "189431",
+      "likeCount": "910",
       "commentCount": "5",
       "channelIcon": "https://yt3.ggpht.com/vHIotvZzUD-MF7tr4eHOc__XhbQ108Q1XjgBz6c0ZCvvfBSquDA9rYLkj8sqmELak4KmVywTGeg=s800-c-k-c0x00ffffff-no-rj"
     },
@@ -2763,8 +2763,8 @@
         }
       },
       "duration": "PT21M13S",
-      "viewCount": "296489",
-      "likeCount": "2384",
+      "viewCount": "302200",
+      "likeCount": "2429",
       "commentCount": "150",
       "channelIcon": "https://yt3.ggpht.com/pRZYvVKeZQBWVNRgwsV_vX0K7Fy6kuP2l26RJtkfEQ77PxgqIZThLeqfMCbYSeAyw0uJ0qMJ9Q=s800-c-k-c0x00ffffff-no-rj"
     },
@@ -2807,9 +2807,9 @@
         }
       },
       "duration": "PT25M45S",
-      "viewCount": "191309",
-      "likeCount": "982",
-      "commentCount": "230",
+      "viewCount": "193252",
+      "likeCount": "998",
+      "commentCount": "232",
       "channelIcon": "https://yt3.ggpht.com/ytc/AIdro_k1sO6Y-IUyQ8e4Lewlv51nMMDhaZDa6EwwW4JILpsXO8o=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -2846,9 +2846,9 @@
         }
       },
       "duration": "PT22M50S",
-      "viewCount": "196188",
-      "likeCount": "1497",
-      "commentCount": "175",
+      "viewCount": "199844",
+      "likeCount": "1517",
+      "commentCount": "176",
       "channelIcon": "https://yt3.ggpht.com/ytc/AIdro_kxTBbI5zPTWtUktm4FOIhfk0EIMFYrR8eUu_ox2rv_lhQ=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -2890,9 +2890,9 @@
         }
       },
       "duration": "PT1H56M5S",
-      "viewCount": "517971",
-      "likeCount": "8732",
-      "commentCount": "66",
+      "viewCount": "519304",
+      "likeCount": "8747",
+      "commentCount": "67",
       "channelIcon": "https://yt3.ggpht.com/skf-NJH7k7GwH5TfwAed4k6QkfThOwXYRLsoT2c-ijXuceeLt95t-Is31dA4PKdRNUpDD2BOv_s=s800-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -2929,49 +2929,10 @@
         }
       },
       "duration": "PT3H10M42S",
-      "viewCount": "116118",
-      "likeCount": "1422",
-      "commentCount": "134",
+      "viewCount": "118956",
+      "likeCount": "1439",
+      "commentCount": "136",
       "channelIcon": "https://yt3.ggpht.com/QNG6IEUgenKkFqlpZXOlUiQ8dQXk7PVmTUPaYHS-z7HcgUrz9zfVE5Py64SAIkWR2cSEcnutbA=s800-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "id": "1rT5s72GzvM",
-      "title": "【#ホロじゃん】ガチャでクリスマスぺこら🎄引くぞおおおおおおおおおおお！！！ぺこ！【ホロライブ/兎田ぺこら】",
-      "channel": "Pekora Ch. 兎田ぺこら",
-      "channelId": "UC1DCedRgGHBdm81E1llLhOQ",
-      "publishedAt": "2026-12-01T13:20:23Z",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/1rT5s72GzvM/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/1rT5s72GzvM/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/1rT5s72GzvM/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/1rT5s72GzvM/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/1rT5s72GzvM/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "duration": "PT2H10M9S",
-      "viewCount": "445860",
-      "likeCount": "9251",
-      "commentCount": "147",
-      "channelIcon": "https://yt3.ggpht.com/B-5Iau5CJVDiUOeCvCzHiwdkUijqoi2n0tNwfgIv_yDAvMbLHS4vq1IvK2RxL8y69BxTwmPhow=s800-c-k-c0x00ffffff-no-rj"
     },
     {
       "id": "9UoXrtMfHG0",
@@ -3007,10 +2968,49 @@
         }
       },
       "duration": "PT20M4S",
-      "viewCount": "141147",
-      "likeCount": "1427",
-      "commentCount": "532",
+      "viewCount": "143824",
+      "likeCount": "1450",
+      "commentCount": "543",
       "channelIcon": "https://yt3.ggpht.com/0HO6_S988tA6HhyeIzzGKal3uKOxvoRuVgT26Q4r2MkZfLaPr-OaeuTXxSAqaAPNxVgL3vgt=s800-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "1rT5s72GzvM",
+      "title": "【#ホロじゃん】ガチャでクリスマスぺこら🎄引くぞおおおおおおおおおおお！！！ぺこ！【ホロライブ/兎田ぺこら】",
+      "channel": "Pekora Ch. 兎田ぺこら",
+      "channelId": "UC1DCedRgGHBdm81E1llLhOQ",
+      "publishedAt": "2026-12-01T13:20:23Z",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/1rT5s72GzvM/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/1rT5s72GzvM/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/1rT5s72GzvM/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/1rT5s72GzvM/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/1rT5s72GzvM/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "duration": "PT2H10M9S",
+      "viewCount": "446737",
+      "likeCount": "9259",
+      "commentCount": "148",
+      "channelIcon": "https://yt3.ggpht.com/B-5Iau5CJVDiUOeCvCzHiwdkUijqoi2n0tNwfgIv_yDAvMbLHS4vq1IvK2RxL8y69BxTwmPhow=s800-c-k-c0x00ffffff-no-rj"
     },
     {
       "id": "TqSvTWWPdO8",
@@ -3051,8 +3051,8 @@
         }
       },
       "duration": "PT4H3M10S",
-      "viewCount": "280329",
-      "likeCount": "2837",
+      "viewCount": "280856",
+      "likeCount": "2839",
       "commentCount": "19",
       "channelIcon": "https://yt3.ggpht.com/wuec9EJq49vLP5Urd_Jtr-2-UcRnKA_Z0VffwgIV5OCkrdiYqKURoN8q431M6MxCnGzMGDtlLw=s800-c-k-c0x00ffffff-no-rj"
     },
@@ -3095,49 +3095,10 @@
         }
       },
       "duration": "PT7H38M41S",
-      "viewCount": "6788192",
-      "likeCount": "38537",
+      "viewCount": "6791928",
+      "likeCount": "38556",
       "commentCount": "3914",
       "channelIcon": "https://yt3.ggpht.com/3V4-21aEuRwC66HvkCHRFMpCfL7ur7Gij68PI6B6-QZ-XxoNi5jSauZ1AWoaoX0ZvmYnMhdZgQ=s800-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "id": "GkpDpGvCOzI",
-      "title": "【🔴モンストLIVE配信】超高難易度クエストついに開幕！『破界の星墓 第3期』完全制覇目指して初見で挑む！※疲れるまでやります※ #1 | クリア済：ロキシーの星墓【しろ】",
-      "channel": "しろ",
-      "channelId": "UCL72kYW8XK4R61kp1R9K69Q",
-      "publishedAt": "2026-12-01T08:12:58Z",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/GkpDpGvCOzI/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/GkpDpGvCOzI/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/GkpDpGvCOzI/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/GkpDpGvCOzI/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/GkpDpGvCOzI/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "duration": "PT5H34M6S",
-      "viewCount": "338496",
-      "likeCount": "790",
-      "commentCount": "17",
-      "channelIcon": "https://yt3.ggpht.com/ytc/AIdro_myZTERq4WO9DRAYbvJGDY-Pbi3pzayOuL7NpT7sOTw3A=s800-c-k-c0x00ffffff-no-rj"
     },
     {
       "id": "ygRdS2ur5DU",
@@ -3173,10 +3134,49 @@
         }
       },
       "duration": "PT1H9M14S",
-      "viewCount": "113905",
-      "likeCount": "931",
+      "viewCount": "115070",
+      "likeCount": "935",
       "commentCount": "182",
       "channelIcon": "https://yt3.ggpht.com/ytc/AIdro_mINK0-QckfmzunenfgVvKqZR99hcWxn6-PgsD0MXAy-rU=s800-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "GkpDpGvCOzI",
+      "title": "【🔴モンストLIVE配信】超高難易度クエストついに開幕！『破界の星墓 第3期』完全制覇目指して初見で挑む！※疲れるまでやります※ #1 | クリア済：ロキシーの星墓【しろ】",
+      "channel": "しろ",
+      "channelId": "UCL72kYW8XK4R61kp1R9K69Q",
+      "publishedAt": "2026-12-01T08:12:58Z",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/GkpDpGvCOzI/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/GkpDpGvCOzI/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/GkpDpGvCOzI/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/GkpDpGvCOzI/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/GkpDpGvCOzI/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "duration": "PT5H34M6S",
+      "viewCount": "339030",
+      "likeCount": "791",
+      "commentCount": "17",
+      "channelIcon": "https://yt3.ggpht.com/ytc/AIdro_myZTERq4WO9DRAYbvJGDY-Pbi3pzayOuL7NpT7sOTw3A=s800-c-k-c0x00ffffff-no-rj"
     }
   ]
 }
